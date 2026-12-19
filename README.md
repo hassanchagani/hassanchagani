@@ -1,89 +1,47 @@
-# Hi, I'm Hassan 👋
+# Hi, I'm Hassan
 
-I lead AI strategy and enablement for Small Business Cards & Payments at Capital One — building the frameworks, tools, and systems that move AI from roadmap item to production reality.
+I lead AI-native software delivery (AI DevEx) at Capital One. My goal is to give builders superpowers with AI tools today while building toward an AI-native software factory. Previously, I led AI Strategy and Enablement for Small Business Cards & Payments.
 
-My focus is on two things: getting cross-functional teams productive with AI tools like Gemini and Claude Code from day one, and building the strategy and surrounding systems that carry AI from pilot to production in the internal workflows our teams depend on and the products our customers use.
+I am a product leader without a traditional software engineering background. Outside of work, I build, run, and evaluate personal multi-agent systems hands-on so I know what holds up in practice.
 
-## What I work on
+## How I think about AI delivery
 
-- 🏗️ **Enterprise AI adoption** — use case prioritization, maturity models, and the
-  org-layer work that makes AI stick. Most AI adoption fails not because of the model
-  but because of the system around it.
-- 🤖 **Agentic AI** — multi-agent architectures, MCP integrations, and the harder
-  question of when autonomous AI workflows create real value versus complexity
-- 🧰 **PM & strategy tooling** — AI-powered tools for product work: prioritization,
-  PRD generation, competitive intel, stakeholder comms
-- 📚 **AI literacy** — curriculum and tooling for helping non-technical people go from
-  AI consumers to AI builders
+Most AI adoption stalls when teams drop a model in without the workflows, guardrails, and context around it. I do not frame reliability as "trusting" AI. An agent earns autonomy through confidence measured on accuracy and quality, tracked per task. Autonomy expands where the evidence holds and pulls back where it does not. Defining what quality means for each task takes most of the work.
 
-## About Me
+## What I'm building
 
-- Head of AI Strategy & Enablement, Small Business Cards & Payments at Capital One
-- Co-lead of the AI Training Hub for the Ismaili community (IPN) — a national Train the Trainer program moving people from prompting to building
-- Studying: agentic mesh architectures, MCP servers, RAG systems — and the practical question of where multi-agent systems earn their complexity
-- Vibe coder — I build with Claude Code and ship real prototypes, because you can't lead AI adoption credibly without building anything yourself
+### Public sandbox: card-fee-calculator
+A small Python library for card processing fees with tests, CI, and an `AGENTS.md` file. I use [card-fee-calculator](https://github.com/hassanchagani/card-fee-calculator) as a public sandbox for testing software-factory workflows.
 
-## What I'm Building
+### Always-on personal agent host
+I run an always-on Mac Mini that executes scheduled agent workflows (Hermes, OpenClaw, Claude Code, Codex, and Ollama) while I drive interactive builds from my laptop.
 
-### AI Adoption Playbooks
-Practical frameworks and working tools for product and strategy leaders building AI into their organizations. Not theory — the operational layer: use case prioritization, maturity models, readiness assessments, and PRD generation. Clone it, open it in Claude Code, and the tools are ready to use.
+### Shared context across agents via MCP
+A git-backed store of markdown notes served over an MCP server with progressive disclosure: a short briefing points to deeper files that agents load only when needed. Keeping one curated context layer lets multiple coding agents and cloud assistants stay aligned without copying prompts across tools.
 
-Slash commands: `/prioritize` `/maturity-assessment` `/prd` `/stakeholder-update` `/readiness-check`
+### Governed coding-run delegation
+One broker dispatches coding runs across Claude Code, Codex, and Google Antigravity CLI. Each run requires my explicit approval, executes in an isolated git worktree with time and spend caps, and reports back through a webhook when it finishes.
 
-→ [ai-adoption-playbooks](https://github.com/hassanchagani/ai-adoption-playbooks)
+### Coding-agent evals and bake-offs
+I run structured comparisons across Claude Code, Codex, and Antigravity on real repo tasks such as CI repair, lint and API fixes, and UI changes with blind screenshot review and archived diffs. This is personal evaluation practice to see where each harness actually works.
 
-### Claude Code Apps — PM & Operator Toolkit
-Three Claude Code apps for product managers and solo business operators. Each is a standalone, open-source agent built to be forked and adapted.
+### One instruction layer across tools
+I consolidate my agent instructions into a single master `AGENTS.md`, thin tool-specific overrides like `CLAUDE.md`, and a separate private-context layer. Treating instructions as a governance layer cuts drift across machines and tools, though seams still remain where individual tools expect their own format or manual updates.
 
-| App | What it does |
-|-----|-------------|
-| **Executive Assistant** | Daily briefings, inbox triage, meeting capture, and comms drafts — so you start the day oriented, not scattered |
-| **Growth Hacker** | Competitor intel, content ideas, experiment briefs, and outreach drafts — signal to action without a growth team |
-| **Runway** | Cash flow snapshots, burn rate tracking, anomaly detection, and 90-day forecasts — financial clarity without a CFO |
+### Personal ops automation
+Scheduled agents handle daily engineering-blog and news digests, inbox and LinkedIn triage, browser and form workflows, a PDF-parsing personal finance app, and a gift-finder app.
 
-### RelateRight
-An AI-powered relationship coaching app that generates personalized improvement plans and delivers daily check-ins. Makes the kind of guidance you'd get from a professional coach accessible to anyone — without the cost.
+### Early Childhood Education Game (planned rebuild)
+A Pokemon-style educational RPG inspired by Montessori three-period lessons, built around exploration, quiz battles, and positive feedback through XP and rewards. I started on Phaser 3 and later tried building an expanded version through the Unreal Engine MCP, which is when my MacBook Pro crashed. Given how heavy Unreal Engine is, I am not going back to it and plan to rebuild the game on a lighter stack as a real-world test case for my local software factory.
 
-### Check Her Vibe *(early stage)*
-An app to help people read interpersonal signals before making a move — figuring out whether the vibes are genuinely there before popping the question.
+## Community work
 
-### Early Childhood Education Game *(name TBD)*
-A Pokémon-style educational RPG built on Phaser 3 that teaches early childhood curriculum through exploration and quiz battles. Always-positive feedback, Montessori-inspired three-period lesson flow, and progress through XP and rewards rather than punishment.
+I co-lead the AI Training Hub for the Ismaili community (IPN), a national Train the Trainer program designed to move community members from AI consumers to AI builders. Courses include *Building an AI-Native Mindset*, *Everyone Can Code*, *Building Your First AI Agent*, and *Becoming a 100x Dev*.
 
-### Stock Price Monitor
-A Python tool that watches a personal portfolio of tickers against configurable price thresholds and sends email alerts with relevant news headlines when conditions are triggered.
+## What I'm focusing on now
 
-### PM Operating System *(work-inspired)*
-Inspired by Aakash Gupta's PM Operating System, I built a version for my team at Capital One — a context-rich AI workspace for product managers with slash commands covering the full PM workflow, sub-agents for multi-perspective review, and org-specific context templates.
+- Evaluating coding agents and defining task-level quality bars
+- Shared agent memory and context governance across tools
+- Local software-factory workflows with human-in-the-loop approvals and isolation
 
----
-
-## Community Work
-
-### AI Training Hub — IPN
-Co-leading a national AI training infrastructure for the Ismaili community in the US. The model: centralized curriculum development, certified facilitators, and deployment across jurisdictions. Goal is to move community members from AI consumers to AI builders through a scalable Train the Trainer approach.
-
-Courses include: *Building an AI-Native Mindset*, *Everyone Can Code*, *Building Your First AI Agent*, and *Becoming a 100x Dev*.
-
----
-
-## What I'm Learning
-
-Staying close to the craft. Projects I've built while studying:
-
-| Project / Course | What I was learning |
-|---|---|
-| Anthropic API & Prompting Courses | API fundamentals, prompt engineering, real-world prompting, tool use, evals |
-| Claude Code for Product Managers *(in progress)* | Using Claude Code as a PM thinking partner — agents, sub-agents, project memory |
-| RAG Chatbot | Full-stack RAG system (FastAPI + ChromaDB + Claude) for semantic search over course materials |
-| UIGen | AI-powered React component generator with live preview (Next.js, Prisma, Claude API) |
-
----
-
-## What's in this GitHub
-
-Everything here is built to be used, not just read. Projects solve real problems. READMEs explain the thinking, not just the code.
-
----
-
-*Connect: [LinkedIn](https://linkedin.com/in/hassanchagani)*
+Connect on [LinkedIn](https://linkedin.com/in/hassanchagani).
